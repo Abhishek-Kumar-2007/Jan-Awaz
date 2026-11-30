@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+  textarea,
+  select {
+    background-color: rgba(241, 245, 249, 0.85);
+  }
+}
+
+*,
+::before,
+::after {
+  border-color: transparent !important;
+  outline-color: transparent;
+}
+
+@keyframes bgKenBurns {
+  0% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.09) translate3d(-1.4%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.05) translate3d(1.2%, -0.4%, 0);
+  }
+}
+
+@keyframes skyShimmer {
+  0% {
+    opacity: 0.28;
+    transform: translate3d(-1.5%, 0%, 0) scale(1.02);
+  }
+  100% {
+    opacity: 0.55;
+    transform: translate3d(1.5%, -1%, 0) scale(1.06);
+  }
+}
+
+.bg-animate-kenburns {
+  animation: bgKenBurns 26s ease-in-out infinite alternate;
+}
+
+.bg-animate-shimmer {
+  background: radial-gradient(circle at 55% 28%, rgba(251, 146, 60, 0.25), transparent 55%),
+    radial-gradient(circle at 35% 75%, rgba(16, 185, 129, 0.18), transparent 55%);
+  animation: skyShimmer 14s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-animate-kenburns,
+  .bg-animate-shimmer {
+    animation: none;
+  }
+}
+
+.leaflet-container {
+  z-index: 1;
+  font-family: inherit;
+}

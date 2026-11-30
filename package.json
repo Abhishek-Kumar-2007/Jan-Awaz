@@ -1,0 +1,22 @@
+{
+  "name": "janawaz-civic-platform",
+  "version": "1.0.0",
+  "description": "JanAwaz - Civic Issue Reporting Platform (PWA + AI Classification, Duplicate/Spam Detection, Multi-Language & Priority Dashboard)",
+  "main": "server/src/index.js",
+  "scripts": {
+    "dev:server": "node --watch server/src/index.js",
+    "start": "node server/src/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "test": "node --test server/tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "exif-parser": "^0.1.12",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.1",
+    "nodemailer": "^10.6.1"
+  }
+}

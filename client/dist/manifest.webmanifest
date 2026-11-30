@@ -1,0 +1,17 @@
+{
+  "name": "JanAwaz",
+  "short_name": "JanAwaz",
+  "description": "Report civic problems in under 1 minute with camera, GPS, voice, and AI routing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f4c81",
+  "icons": [
+    {
+      "src": "/icons/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
